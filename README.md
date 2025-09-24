@@ -1,19 +1,19 @@
-# Web Service Performance Analysis
+# RAG_ReRanker hybrid apporach
 
-This project contains a simple web service built to analyze and benchmark the performance of different kinds of API endpoints. It's a great way to explore how I/O-bound versus CPU-bound tasks behave in a web context.
-
+This project builds a small question-answering service using Retrieval-Augmented Generation (RAG) over a set of industrial safety PDFs, including Regulation (EU) 2023/1230. It features a baseline similarity search enhanced with a hybrid reranker for better accuracy. The system is powered by a FastAPI server and includes automated result generation for evaluation.
 ## Setup
 
-1.  **Prerequisites**: Ensure you have Python 3.8+ and `pip` installed.
 
-2.  **Clone the repository**:
+1.  **Clone the repository**:
     ```bash
-    git clone <your-repository-url>
-    cd <repository-directory>
+    git clone https://github.com/UB2002/RAG_ReRanker
+    cd RAG_ReRanker
     ```
 
-3.  **Install dependencies**:
+1.  **Install dependencies**:
     ```bash
+    python -m venv venv
+    source venv/bin/activate
     pip install -r requirements.txt
     ```
 
@@ -23,6 +23,8 @@ Start the web server using `uvicorn`. It will be accessible at `http://127.0.0.1
 
 ```bash
 uvicorn main:app --host 0.0.0.0 --port 8000
+# or 
+fastapi dev server.py
 ```
 
 ## Example `curl` Requests
@@ -31,15 +33,12 @@ Here are two examples to test the running service.
 
 #### Easy Request
 
-This is a simple `GET` request to an asynchronous endpoint that simulates a quick, non-blocking I/O operation.
-
 ```bash
 curl -X POST http://localhost:8000/ask -H "Content-Type: application/json" -d '{"q": "What is the subject matter of Regulation (EU) 2023/1230?", "k": 3, "mode": "baseline"}'
 ```
 
 #### Tricky Request
 
-This `POST` request hits a synchronous, CPU-bound endpoint. It requires a JSON payload with a specific structure and triggers a computationally intensive task on the server, blocking the server's event loop.
 
 ```bash
 curl -X POST http://localhost:8000/ask -H "Content-Type: application/json" -d '{"q": "How can the list of high-risk machinery in Annex I be amended?", "k": 5, "mode": "reranker"}'
