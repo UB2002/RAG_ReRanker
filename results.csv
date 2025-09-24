@@ -1,0 +1,98 @@
+Question,Baseline Answer,Baseline Scores,Reranker Answer,Reranker Scores
+What is the subject matter of Regulation (EU) 2023/1230?,"JULY 2023
+Regulation (EU) 2023/1230 
+enters into force. [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 3), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","0.7056, 0.6907, 0.6405, 0.6296, 0.6179","JULY 2023
+Regulation (EU) 2023/1230 
+enters into force. [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 3), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","9.4836, 8.2351, 7.9293, 7.8971, 7.8879"
+Which directives does Regulation (EU) 2023/1230 repeal?,"( 5 ) Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance  
+of products and amending Directive 2004/42/EC and Regulations (EC) No 765/2008 and (EU) No 305/2011 (OJ L 169, 25.6.2019, 
+p. [Citation: CELEX_32023R1230_EN_TXT.pdf (page 2)]","0.6755, 0.6527, 0.6517, 0.6470, 0.6267","20 JANUARY 2027
+Application of  Regulation 
+(EU)  2023/1230 for  private 
+companies
+2023 2024 2025 2026 2027
+Machines must comply with the requirements of Directive 
+2006/42/EC; it will not be possible to issue declarations of 
+conformity to Regulation (EU) 2023/1230. [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 3), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","8.2122, 6.8939, 6.1682, 5.9818, 5.8023"
+What products are excluded from the scope of Regulation (EU) 2023/1230?,"Those products should 
+also be excluded from the scope of this Regulation. [Citation: CELEX_32023R1230_EN_TXT.pdf (page 3)]","0.7727, 0.6637, 0.6619, 0.6617, 0.6515","Those products should 
+also be excluded from the scope of this Regulation. [Citation: CELEX_32023R1230_EN_TXT.pdf (page 3)]","12.2770, 10.7780, 10.2698, 9.6829, 9.6517"
+What are the definitions of 'machinery' in Regulation (EU) 2023/1230?,"A GUIDE TO THE 
+MACHINERY 
+REGULATION (EU)
+2023/1230
+Key changes and challenges [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 1), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","0.7765, 0.6985, 0.6978, 0.6944, 0.6934","BEFORE 20TH JANUARY 2027
+MACHINERY REGULATION (EU) 2023/1230 TIMELINE
+AFTER 20TH JANUARY 2027
+Machines must comply with the requirements of 
+Regulation (EU) 2023/1230 and be accompanied by an 
+EU Declaration of Conformity under that regulation. [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 3), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","9.1280, 8.3463, 7.8957, 7.6244, 7.5435"
+What is a 'substantial modification' according to Regulation (EU) 2023/1230?,"SUBSTANTIAL MODIFICATION         
+NO      NO      
+NO      
+NO      
+YES      
+NO      
+YES      
+YES      YES      
+YES      
+Figure 127: Decision steps for determining a significant modification (Source: Interpretation paper on the subject of “Signifi‐
+cant Modif
+ication of Machinery”, BMAS Germany 2015)
+🏭 RESPONSIBILITY OF THE USER
+160 S P E C I A L  I N F O R M A T I O N  | Guide for Safe Machinery 8007988/2024-10-21 | SICK
+Subject to change without notice [Citation: SICK â€” Guide for Safe Machinery: Six Steps to a Safe Machine (page 160), https://www.sick.com/media/docs/8/78/678/special_information_guide_for_safe_machinery_en_im0014678.pdf]","0.5528, 0.5332, 0.5232, 0.5200, 0.5172",No answer,"7.5154, 7.2307, 7.1612, 7.1558, 7.0087"
+What are the obligations of manufacturers under Regulation (EU) 2023/1230?,"( 5 ) Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance  
+of products and amending Directive 2004/42/EC and Regulations (EC) No 765/2008 and (EU) No 305/2011 (OJ L 169, 25.6.2019, 
+p. [Citation: CELEX_32023R1230_EN_TXT.pdf (page 2)]","0.7252, 0.7080, 0.6981, 0.6958, 0.6643","Manufacturers may also be required by other Union legal acts 
+to draw up an EU declaration of conformity. [Citation: CELEX_32023R1230_EN_TXT.pdf (page 7)]","9.1000, 8.1626, 8.1620, 8.1533, 8.0557"
+How can the list of high-risk machinery in Annex I be amended?,"Re-ordering of the annexes
+The annexes have been re-ordered to provide a better flow, with the essential health and safety regulations 
+(EHSRs) moving to Annex III, and the requirements for categories of machines and products, and the indicative list 
+of safety components moving  to Annex I &II. [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 4), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","0.6906, 0.6817, 0.6816, 0.6556, 0.6486",An indicative list of safety components is set out in Annex II. [Citation: CELEX_32023R1230_EN_TXT.pdf (page 18)],"7.0991, 6.9713, 6.5348, 6.2144, 6.0928"
+What requirements apply to instructions for use in digital format under Regulation (EU) 2023/1230?,"Instructions for use shall contain, where applicable, at least the following information:  
+(a) the business name and full address of the manufacturer and, where applicable, of its authorised 
+representative; 
+(b) the designation of the machinery or related product as marked on the machinery or related product 
+itself, except for the serial number (see section 1.7.3);  
+(c) the EU declaration of conformity, or the internet address or machine readable code, where the EU 
+declaration of conformity can be accessed, in accordance with Article 10(8);  
+(d) a general description of the machinery or related product;  
+(e) the drawings, diagrams, descriptions and explanations necessary for the use, maintenance and repair 
+of the machinery or related product and for checking its correct functioning;  
+(f) a description of the workstation(s) likely to be occupied by operators;  
+(g) a description of the intended use of the machinery or related product;  
+(h) warnings concerning the ways in which the machinery or related product must not be used that 
+experience has shown might occur;  
+(i) assembly, installation and connection instructions, including drawings, diagrams and the means of 
+attachment and the designation of the chassis or installation on which the machinery or related 
+product is to be mounted;  
+(j) instructions relating to installation and assembly for reducing noise or vibration;  
+(k) instructions for the putting into service and use of the machinery or related product and, if necessary, 
+instructions for the training of operators;  
+(l) information about the residual risks that remain despite the inherent safe design measures, safe ­
+guarding and complementary protective measures adopted;  
+(m) instructions on the protective measures to be taken by the user, including, where appropriate, the 
+personal protective equipment to be provided;  
+(n) the essential characteristics of tools, which may be fitted to the machinery or related product;  
+(o) the conditions in which the machinery or related product meets the requirement of stability during 
+use, transportation, assembly, dismantling when out of service, testing or foreseeable breakdowns;  
+(p) instructions with a view to ensuring that transport, handling and storage operations can be made 
+safely, giving the mass of the machinery or related product and of its various parts where these are 
+regularly to be transported separately;  
+(q) the operating method to be followed in the event of accident or breakdown; if a blockage is likely to 
+occur, the operating method to be followed so as to enable the equipment to be safely unblocked;  
+(r) the description of the adjustment and maintenance operations that should be carried out by the user 
+and the preventive maintenance measures that should be observed taking account of the design and 
+the use of the machinery or related product;  
+(s) instructions designed to enable adjustment and maintenance to be carried out safely, including the 
+protective measures that should be taken during these operations;  
+(t) the specifications of the spare parts to be used, when these affect the health and safety of operators;
+EN L 165/60 Official Journal of the European Union 29.6.2023 [Citation: CELEX_32023R1230_EN_TXT.pdf (page 60)]","0.5999, 0.5954, 0.5730, 0.5631, 0.5592","20 JANUARY 2027
+Application of  Regulation 
+(EU)  2023/1230 for  private 
+companies
+2023 2024 2025 2026 2027
+Machines must comply with the requirements of Directive 
+2006/42/EC; it will not be possible to issue declarations of 
+conformity to Regulation (EU) 2023/1230. [Citation: Rockwell â€” A Guide to the Machinery Regulation (EU) 2023/1230 (page 3), https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf]","8.9608, 8.8927, 7.8769, 7.7050, 7.2052"

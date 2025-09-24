@@ -1,0 +1,7 @@
+venv
+db.sqlite
+bm25.pkl
+chunk_ids.pkl
+faiss_index.pkl
+data
+__pycache__
